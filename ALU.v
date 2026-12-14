@@ -1,4 +1,4 @@
-module ALU (
+module ALU ( 
     input [511:0] A1,
     input [511:0] A2,
     output reg [511:0] A3,
